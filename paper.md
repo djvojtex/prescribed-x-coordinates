@@ -1,4 +1,4 @@
-# Two counterexamples for prescribed x-coordinates
+# Two counterexamples to the claim of infinitely many curves in Sajad Salami’s Theorem 1.2 (arXiv:2510.27109v1)
 
 **Wojciech Piotrowicz** · dj Vojtex · Poland · z Astra 6.3
 

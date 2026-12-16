@@ -1,4 +1,4 @@
-# Dwa kontrprzykłady dla zadanych odciętych
+# Dwa kontrprzykłady do tezy o nieskończenie wielu krzywych w twierdzeniu 1.2 Sajada Salamiego (arXiv:2510.27109v1)
 
 **Wojciech Piotrowicz** · dj Vojtex · Poland · z Astra 6.3
 
