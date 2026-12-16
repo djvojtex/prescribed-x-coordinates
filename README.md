@@ -42,4 +42,4 @@ The Python checks can also be run alone with `python3 verification/check.py`. Th
 
 ---
 
-Version 1 · 16 December 2026. Prepared with AI assistance (OpenAI Codex). “Astra 6.3” is part of the author's chosen byline. This note has not been independently peer reviewed. No priority claim is made.
+Version 1 · 16 December 2026. Prepared with AI assistance (OpenAI Codex). “Astra 6.3” is part of the author's chosen byline. This note has not been independently peer reviewed.

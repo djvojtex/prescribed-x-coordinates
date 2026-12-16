@@ -147,4 +147,4 @@ python3 verification/verify.py
 
 ---
 
-Prepared with AI assistance (OpenAI Codex). “Astra 6.3” is part of the byline chosen by the author. Version 1, 16 December 2026. This note has not been independently peer reviewed. No priority claim is made.
+Prepared with AI assistance (OpenAI Codex). “Astra 6.3” is part of the byline chosen by the author. Version 1, 16 December 2026. This note has not been independently peer reviewed.

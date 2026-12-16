@@ -147,4 +147,4 @@ python3 verification/verify.py
 
 ---
 
-Opracowanie z pomocą AI (OpenAI Codex). „Astra 6.3” jest częścią podpisu wybranego przez autora. Wersja 1 z 16 grudnia 2026. Notatka bez niezależnej recenzji. Nie zgłaszamy roszczenia do pierwszeństwa.
+Opracowanie z pomocą AI (OpenAI Codex). „Astra 6.3” jest częścią podpisu wybranego przez autora. Wersja 1 z 16 grudnia 2026. Notatka bez niezależnej recenzji.
