@@ -15,3 +15,5 @@ The proof extends Scott Schubr's [circular-gap and rank-profile framework](https
 **Disclosure:** research development and writing were AI-generated under the human contributor's direction. No independent human verification, peer review, or publication priority is claimed. This work is shared to enable independent mathematical review.
 
 Derived research text and verification code are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with attribution to Scott Schubr for the adapted framework and code. Prior results are credited in the proof.
+
+**Version 1.1 (30 December 2026):** The connectivity argument now proves the stronger maximal-gap estimate M-14 using pair-sum separation. This supplies the previously insufficient numerical comparison 2W-M > M-8. The theorem, exact certificates, and replay results are unchanged.
