@@ -1,0 +1,3098 @@
+{
+  "status": "all roots replayed",
+  "root_layer": 171,
+  "root_count": 202,
+  "verified_roots": [
+    {
+      "position": 0,
+      "file": "root-000.jsonl",
+      "sha256": "0ce7115052de27cd8aef4dec84bc269c369d3aa9df6fe9b96b40e5ee769a4768",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 1,
+      "file": "root-001.jsonl",
+      "sha256": "ba32c8ce92c7993cfa5048ae4ea9c528cdee4eb812f0411278593569782abcce",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 8,
+        "dual": 9,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 2,
+      "file": "root-002.jsonl",
+      "sha256": "2d2bbbc2aca8c96785e67d1165cc9d125b0674040925489b2ceb13e21185cf5e",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 5,
+        "dual": 6,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 3,
+      "file": "root-003.jsonl",
+      "sha256": "c185ab820485f71b60010ef0efe84b1c102b38c1677e65cd26fa9fc078059ec0",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2,
+        "dual": 3,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 4,
+      "file": "root-004.jsonl",
+      "sha256": "ad32e8e5b0b38dadfcd7c9345b2bf79b2216cd91836c3b2d19e2dcd1cffb12f0",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "dual": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 5,
+      "file": "root-005.jsonl",
+      "sha256": "ab45b538f43c641332c499736bb206d563b2c88fee5f5b5eef93bda49b2d6525",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2,
+        "dual": 3,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 6,
+      "file": "root-006.jsonl",
+      "sha256": "b22cfef5e40e9542401aefc9f7e3ea90e81b1082c6134e8f2f7e07f5547fa6bc",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 7,
+      "file": "root-007.jsonl",
+      "sha256": "1dadf0bb85ad40018b20228393aa6cba31ba3d59cd2e913e2cffb16874aa7fd9",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 9,
+        "dual": 10,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 8,
+      "file": "root-008.jsonl",
+      "sha256": "f1924c802888ee9569d157beb6d04f74f4e67289a7b63043b9f8ac29f18788af",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 9,
+      "file": "root-009.jsonl",
+      "sha256": "4efa0714d37244ecd4573a4b23c5e279387feed184f6b77ed1e9bf0e735ddaaa",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 10,
+      "file": "root-010.jsonl",
+      "sha256": "7c0e41d7a352c09375c3b714b00ec8d4c99b12aee078d9909415863089cfd95b",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "dual": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 11,
+      "file": "root-011.jsonl",
+      "sha256": "bf2f5813e99c8e95a9537d1e26755d87aecba66049e104cf02bf32f428dedf77",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 5,
+        "dual": 6,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 12,
+      "file": "root-012.jsonl",
+      "sha256": "bd5281b718c0301b5a96ec1ff46502cd09135b9c0a772fe1ee040e6ff9f12d8b",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 13,
+      "file": "root-013.jsonl",
+      "sha256": "9a7d3e383ac767e07a7dd8914990c92501eeb3a3afc3f9f4ce7b5a46c5efe9af",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 14,
+      "file": "root-014.jsonl",
+      "sha256": "a4e1786b29164701cee580b40aaad09e9021d30109b1738d30868f0fa62342de",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 144,
+        "dual": 347,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 15,
+      "file": "root-015.jsonl",
+      "sha256": "a16a584b350ef280cfb877facb3e046cb0affde4e553f43a1fd842d13bdd88c8",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 19,
+        "dual": 65,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 16,
+      "file": "root-016.jsonl",
+      "sha256": "2f41bd398742cdd539ebad5dca115a723d314f7e82a820e8043f3937ddb68f0f",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 4,
+        "dual": 13,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 17,
+      "file": "root-017.jsonl",
+      "sha256": "33ddacdc547e5ef5648a0d2a5437fe70e7c081ddbb489b4f0219027a917a75a2",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 3,
+        "dual": 4,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 18,
+      "file": "root-018.jsonl",
+      "sha256": "ed82a4abe9cf5ecca484ec3ee7ddc5414d84a28c10f4989fed3efa6f38906934",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 19,
+      "file": "root-019.jsonl",
+      "sha256": "9267791eb87e7f1ffc621f18862006d7dd02e6a6db378b127a25c2d696f04c5b",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 20,
+      "file": "known153-root020.jsonl",
+      "sha256": "6be81c4dae2107d369dc5b803f1f848cf292c0d7fa4bed32b24591263d94e6e0",
+      "replay_log": "verify-known153-root020.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2710,
+        "dual": 4022,
+        "split": 1328,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 21,
+      "file": "root-021.jsonl",
+      "sha256": "483577313f81ba74c12d4b92fa763fa9a0e37fea06a3dc250afddd22fa4579e1",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 140,
+        "dual": 384,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 22,
+      "file": "root-022.jsonl",
+      "sha256": "1185c8817866768579f9984709aeffaa885b9c0e20d5fbe8063e39141df43b5c",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 298,
+        "dual": 579,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 23,
+      "file": "root-023.jsonl",
+      "sha256": "004281a8578078753c13f5b282e249dd348ba66d2517ff328ad578ba5840d7e1",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 24,
+      "file": "root-024.jsonl",
+      "sha256": "d7c207687ca039c10003ba584f16d671054f385c6cfc4ffc0ce9326ef252bb82",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 25,
+      "file": "root-025.jsonl",
+      "sha256": "10cb67c103ce0a4fbf0f501d284e0e33f155b3b7f296682a3dbed2e4d50006cc",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 26,
+      "file": "root-026.jsonl",
+      "sha256": "795c203457a69ff4d2db203841f8d16e0182cbd2624ec8343aea59919e493ac5",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 27,
+      "file": "root-027.jsonl",
+      "sha256": "6d0ba61676827cd473849efe21a8520f00542eee069c18451238127b6862c973",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 28,
+      "file": "root-028.jsonl",
+      "sha256": "8ce6027e7112ebdcfe6d972358fea53c052a3bb1764aaa2f5c9ab2c6bdf0bdb4",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2,
+        "dual": 3,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 29,
+      "file": "root-029.jsonl",
+      "sha256": "b00b40ff23408c121cb0de64122b2a100ca577bc06175b6bfa2531d06a325141",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 30,
+      "file": "root-030.jsonl",
+      "sha256": "921ec5d5130baf5bceb78080b6798fa1b0d8e541ae2ba5ac16ec7847beff81bd",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 31,
+      "file": "root-031.jsonl",
+      "sha256": "97bda17e00bda14a396ff0337791a17ad6576a2b8907c5136b1f67e88d7465be",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 7,
+        "dual": 17,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 32,
+      "file": "root-032.jsonl",
+      "sha256": "e3a48f94e3c6c2e49edb6e7c17289c3af779a4b902cff4a52ee2e433d073021d",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 33,
+      "file": "root-033.jsonl",
+      "sha256": "0e7797169c2ccc8f34bdc1707396ac3dd6ed969b805e592e9d00e76759cc608e",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 31,
+        "dual": 68,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 34,
+      "file": "root-034.jsonl",
+      "sha256": "5635e851649b69225e94ed8ac6bf3b9f4f003c5fc2c8332fabb33bb7d39d498d",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 6,
+        "dual": 6,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 35,
+      "file": "root-035.jsonl",
+      "sha256": "60dae8f5371d8c472ae808fed1bdb3e383f6e2e8cbdc17d0ef2ec8d79baacd7c",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 4,
+        "dual": 4,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 36,
+      "file": "root-036.jsonl",
+      "sha256": "fe230fe001fe168fd48b476afa2afe8346b5b705dda0500958388284b3cadf8d",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1253,
+        "dual": 1518,
+        "split": 920,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 37,
+      "file": "flex-037.jsonl",
+      "sha256": "e6823768b16a1dde389dfa32c3c68ff8dd6c16b8bb463bef95f0aac59732df9d",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 5347,
+        "dual": 6580,
+        "split": 4026,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 38,
+      "file": "root-038.jsonl",
+      "sha256": "e23811b728adc23a679c7db456bd2a9e876bc63ddea3b035fa2d7319e97afeb7",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 39,
+      "file": "root-039.jsonl",
+      "sha256": "991e53b41aa4533b10f6618daae7fa7db4706f13f8f4c4880bf18cf09606628a",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 170,
+        "dual": 93,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 40,
+      "file": "flex-known153-040.jsonl",
+      "sha256": "c4ca69ec448da3ee11c82cc8d30ba06862bc7f08b5e5116b2f2aef89905e4cd4",
+      "replay_log": "verify-flex-known153-040.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 728,
+        "dual": 1695,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 41,
+      "file": "root-041.jsonl",
+      "sha256": "ccb619e8581ab9975fb28238f7b113297f00dafa5266e6424bb85c1600b09066",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 42,
+      "file": "root-042.jsonl",
+      "sha256": "598c8009e41e2d6e33462b44677810c288e384c7053f5e78c99b8f91861643ed",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 151,
+        "split": 88,
+        "dual": 317,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 43,
+      "file": "root-043.jsonl",
+      "sha256": "578a0200621fd00eb4ab9f753dd687196798c87158ac72530727bf397084e661",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 190,
+        "dual": 630,
+        "split": 80,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 44,
+      "file": "flex-044.jsonl",
+      "sha256": "2acd36a74417a892b3272257fc29c8005ed2ea8dd45cc567c497d642e0348f1c",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 5284,
+        "split": 4496,
+        "dual": 6793,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 45,
+      "file": "fastresume-known153-045.jsonl",
+      "sha256": "f4a2c47ceedca21c57f5366858e428e42472c2ad1d12de3d3cc53f3d1c2eaf99",
+      "replay_log": "verify-fastresume-known153-045.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 12631,
+        "dual": 21097,
+        "split": 10563,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 46,
+      "file": "flex-known153-046.jsonl",
+      "sha256": "349aa8072743b90871448d89add0efd493be9bf3843eb4116447214fb0e78625",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 655,
+        "dual": 965,
+        "split": 198,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 47,
+      "file": "root-047.jsonl",
+      "sha256": "a7f669a88145ef85f07f18cf3ce7eca85a26a4c786d60e5ac2fad4bdd29cea94",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 254,
+        "dual": 584,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 48,
+      "file": "root-048.jsonl",
+      "sha256": "14ef9397854c186bf7f0849092fe7ab257d3fb1eeaf7ffa3668c849be5d11e72",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 17,
+        "dual": 19,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 49,
+      "file": "root-049.jsonl",
+      "sha256": "514a5e39b15776442f558ddb3147c8eef3336786c7c38a93f5aa887d85dd758e",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 13,
+        "dual": 20,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 50,
+      "file": "root-050.jsonl",
+      "sha256": "d2745779f00af7ffde1f0d71c4c27a43f0994af066f3e754aecd763e539231d6",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 5,
+        "dual": 11,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 51,
+      "file": "root-051.jsonl",
+      "sha256": "f513b57ff4f865911b2213ac854082655b884a82ad260eea66bf950f0bcd1bbc",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 38,
+        "dual": 69,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 52,
+      "file": "root-052.jsonl",
+      "sha256": "efda432960cca8eb26df7b3e76e291f63ee057b77463f4345ae777ea40af5bab",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 10,
+        "dual": 18,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 53,
+      "file": "root-053.jsonl",
+      "sha256": "ee22deb0bdac82bbd2c7aca7398c3a2e5be9422489cdc6472a60f581c5aa1e66",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 20,
+        "dual": 39,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 54,
+      "file": "root-054.jsonl",
+      "sha256": "5384ed7130fa48e47e01c1c7e970dec0d7c3387ed7a953d7497822e96efd8a28",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 149,
+        "dual": 201,
+        "split": 98,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 55,
+      "file": "flex-known153-055.jsonl",
+      "sha256": "52cc8411f59acf824d8579679a097c051280739f18190f72b5e6aeb0bd75f47d",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 3531,
+        "dual": 7992,
+        "split": 2096,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 56,
+      "file": "root-056.jsonl",
+      "sha256": "c0221f77744292046d32f592c6599080492f943314855f88e657f2e3d4477a1f",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 5,
+        "dual": 5,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 57,
+      "file": "root-057.jsonl",
+      "sha256": "d6295dc83d306ee1e7d968d0a2735bff144ec6e95c04cbe6756b27224106fb5d",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 54,
+        "dual": 119,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 58,
+      "file": "root-058.jsonl",
+      "sha256": "2a9a90038db74e6813e1def8c1639331975a18be9111070f45ebedaf21018f1c",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 25,
+        "dual": 29,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 59,
+      "file": "root-059.jsonl",
+      "sha256": "d6a538d7ac524e67d33796d4d7bfccfa2f849db9cc0963983734f3b890719851",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 64,
+        "dual": 117,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 60,
+      "file": "root-060.jsonl",
+      "sha256": "9c913024dc6c076ba14ae18c85f5ed8f513fda41308e23f734fead7775549283",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 42,
+        "dual": 60,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 61,
+      "file": "root-061.jsonl",
+      "sha256": "4f3cadcec05904c66c18bec48b98a9affe42083fbdac104c6dd4bf229b1c90ba",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 8,
+        "dual": 5,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 62,
+      "file": "root-062.jsonl",
+      "sha256": "7993ca5b13fdb95ed5da8a25b0afd53ca59a8ed206901e72c999ed140665c7db",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 54,
+        "dual": 61,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 63,
+      "file": "root-063.jsonl",
+      "sha256": "2ae26b584ce4cde1a1adef1e1c41554c0445729f07a7a70c93f1e3ddda469eb7",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 557,
+        "dual": 653,
+        "split": 304,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 64,
+      "file": "root-064.jsonl",
+      "sha256": "69d504071fc6ac9fcc1a4bd05c30178b6488c8e0cc982f2844e393b3987bcf91",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "dual": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 65,
+      "file": "root-065.jsonl",
+      "sha256": "4062af07ac1ffc64d778a2ab3b484f9d939bf6dfd9fee3f03494defaa9f0719b",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 202,
+        "dual": 420,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 66,
+      "file": "flex-066.jsonl",
+      "sha256": "41cbfec34e5d919dd39094fc1f6b327eab4418e845426b97b7fb1800b8d4dcfa",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1996,
+        "dual": 3442,
+        "split": 768,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 67,
+      "file": "root-067.jsonl",
+      "sha256": "f97485ef56a9ef6dd49b527b088f00743dfb0bd617e249133ec07c8f603e6b65",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 362,
+        "dual": 714,
+        "split": 96,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 68,
+      "file": "flex-known153-068.jsonl",
+      "sha256": "a8807a147d194e85a30f3d14186448ae3b7c755a6e62459c0ee3a50816e22a41",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2319,
+        "dual": 2974,
+        "split": 1546,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 69,
+      "file": "root-069.jsonl",
+      "sha256": "b4dacd53a9d6910bc768969cd356d38ffd52830b2a71b32928f0e156b65af8ee",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 27,
+        "dual": 82,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 70,
+      "file": "flex-070.jsonl",
+      "sha256": "1a8e3c92362b40912d8a827f97ca1a6f378b08f0a14d124dd791630bce901933",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1604,
+        "dual": 2387,
+        "split": 768,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 71,
+      "file": "flex-known153-071.jsonl",
+      "sha256": "8399d08350ebab8ad82f0c1cf2c2e8b4c72a82b0ee085f3b92c23126e6335c98",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1104,
+        "dual": 1622,
+        "split": 550,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 72,
+      "file": "root-072.jsonl",
+      "sha256": "b6cf48d296b724e698e0202ef5fd57da44c223c91ed0f721abfc73472c74352a",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 269,
+        "dual": 541,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 73,
+      "file": "root-073.jsonl",
+      "sha256": "0d22a2f17bcd421272b2d8677102cd954d14fa856fe6a20f23e7983d18bb8b89",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 360,
+        "dual": 828,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 74,
+      "file": "root-074.jsonl",
+      "sha256": "e3ecbf60fc93a33ee77e3f50ff935226bd85395419c8019d00c5db6db64c06f0",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 110,
+        "dual": 206,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 75,
+      "file": "root-075.jsonl",
+      "sha256": "e8be876cb76761f41dbd881ba25bcccc5489fc6b6e950a29705955c0d66aae8d",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 167,
+        "dual": 368,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 76,
+      "file": "root-076.jsonl",
+      "sha256": "0587e422db476b6959d029df374ce57ce41c2c5275abb6ca30d74507cc83770e",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 60,
+        "dual": 116,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 77,
+      "file": "root-077.jsonl",
+      "sha256": "b41f96a02d115fd2bffb8461cbf0822d10e5f1cb62ced300b7867d19e99fc504",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 8,
+        "dual": 9,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 78,
+      "file": "root-078.jsonl",
+      "sha256": "aebc8fca5fbf42bbd381880aae31a92f95ad5277644ff626881df262668eacb9",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 95,
+        "dual": 264,
+        "split": 24,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 79,
+      "file": "flex-known153-079.jsonl",
+      "sha256": "e6e1213c5d29a59fa3ad5d685ca3286f5f76a0f076706a4299520737d530df48",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2998,
+        "dual": 6383,
+        "split": 1622,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 80,
+      "file": "root-080.jsonl",
+      "sha256": "3a1addd466104a8bc31710f787caa07e30028187db83e5f22aeefd3d486efe68",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 47,
+        "dual": 52,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 81,
+      "file": "warm-known153-081.jsonl",
+      "sha256": "ee966b76946ed0430a7c70b71591202551fa55c70d36975562dec6173a668ced",
+      "replay_log": "verify-fastrank-warm-known153-081.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 3250,
+        "dual": 6188,
+        "split": 2448,
+        "early_signed": 8,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 82,
+      "file": "fastresume-known153-082.jsonl",
+      "sha256": "966b7c4b49e1899891823f60c4e2a15a28f77114b19e553ec5b83d13b9ee130d",
+      "replay_log": "verify-fastresume-known153-082.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 9996,
+        "dual": 17622,
+        "split": 4945,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 83,
+      "file": "root-083.jsonl",
+      "sha256": "5bf9b945650dc2fe721d736db350846768dcba7d520b51c8bfda316ef18dc63e",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 339,
+        "dual": 634,
+        "split": 216,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 84,
+      "file": "warm-known153-084.jsonl",
+      "sha256": "f50d6fa21fbef9a9b803fe4f94d1117985e6916fd753fc0a9805316fd95d4a27",
+      "replay_log": "verify-warm-known153-084.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2200,
+        "dual": 4397,
+        "split": 1466,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 85,
+      "file": "flex-085.jsonl",
+      "sha256": "75fb9847c5f14b7ca92901b0d85fca6a72d566c9d127334b96345f32b5803c73",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1258,
+        "dual": 2093,
+        "split": 655,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 86,
+      "file": "root-086.jsonl",
+      "sha256": "410028cef3da83ff827f5121284ffefb4b54bf61dca4a28dacdc885ac970bc03",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 348,
+        "dual": 661,
+        "split": 217,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 87,
+      "file": "root-087.jsonl",
+      "sha256": "2baa39fb3b3fe19fe38c242c0bcebc1d0085146fcbf4bf4652941aca2caf62ae",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2,
+        "dual": 5,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 88,
+      "file": "fast-known153-088.jsonl",
+      "sha256": "fcfbe02887a3cdc1f5b6e9a70254a0297a1c9564711ae80e2558376174cf8952",
+      "replay_log": "replay-fast-pass1.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2443,
+        "dual": 3658,
+        "split": 1783,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 89,
+      "file": "root-089.jsonl",
+      "sha256": "66e8e29630c75f20948c34aa4092dd3bbb088eebf54279f2a404345ae9405fe6",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 3,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 90,
+      "file": "root-090.jsonl",
+      "sha256": "3c7ffd257c03be86253c8f965b678d046608555708c66733067bd47e4c7d177b",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 71,
+        "dual": 125,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 91,
+      "file": "root-091.jsonl",
+      "sha256": "50ef371a152e30e41c18d394241f055a58a66ec989f8942fcd8c83b7ef08dcd1",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 210,
+        "dual": 381,
+        "split": 40,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 92,
+      "file": "root-092.jsonl",
+      "sha256": "507cb6ff57a39edeba2589de81e9bdb6a9751e406c3d6f9a0fb50cc32df997d6",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 9,
+        "dual": 11,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 93,
+      "file": "root-093.jsonl",
+      "sha256": "f0b22f58968656c2181a2d2d9fdedeccc948bc0dff9a69c056a5dfa99d41dc01",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 70,
+        "dual": 129,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 94,
+      "file": "flex-known153-094.jsonl",
+      "sha256": "b826f38dd5179d95e6b1370757d8cfe6ecdb3cda43fc30cfe21121dc7054009f",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1554,
+        "dual": 3237,
+        "split": 687,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 95,
+      "file": "root-095.jsonl",
+      "sha256": "61951da38f4d7e3a94429401e244efc0ad9df77ac7cc14eabd8056a7a5477290",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 42,
+        "dual": 87,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 96,
+      "file": "flex-known153-096.jsonl",
+      "sha256": "c1d7cae96cd89d6457f015f449c890341bc3a1412e92de84785a8c2f48af60ea",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 866,
+        "dual": 2001,
+        "split": 227,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 97,
+      "file": "flex-known153-097.jsonl",
+      "sha256": "c2e67f1f00b7a3c4fcb9a17a6793073c4deac5339630f78804427870a15c3685",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1253,
+        "dual": 2094,
+        "split": 571,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 98,
+      "file": "root-098.jsonl",
+      "sha256": "f1c562e495479cc66237b74b40e69097bac6d665609a3c878ffb22e509c84e42",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 20,
+        "dual": 36,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 99,
+      "file": "root-099.jsonl",
+      "sha256": "0b55836f6e79365a575098390d556c3040dfcd09cefb079c4fb8ad0f076a7c89",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 33,
+        "dual": 55,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 100,
+      "file": "root-100.jsonl",
+      "sha256": "6bf3c4193389ac25d0805937de5d2b4bdb15d11559e5ef4a0be4dc09dc17d047",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 781,
+        "dual": 1197,
+        "split": 502,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 101,
+      "file": "root-101.jsonl",
+      "sha256": "d26bbafd636e4e3a0bf79f9b1caa8048ed7bb3b3c8cdc18049916900a2962f2d",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 80,
+        "dual": 119,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 102,
+      "file": "root-102.jsonl",
+      "sha256": "a8ee29bfd87022a46733a318c3fae1839c8511b281669588140d4894e3344e78",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 56,
+        "dual": 128,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 103,
+      "file": "root-103.jsonl",
+      "sha256": "032ef26dd73f223ee315aa9c98b77d16a30c8e80b3132abad3c12023ad72f4f4",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 55,
+        "dual": 114,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 104,
+      "file": "root-104.jsonl",
+      "sha256": "73d81feebdb6fc33a4720cb2cf85a6006c21a7257a207c4807b5172cbdc61e78",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 27,
+        "dual": 47,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 105,
+      "file": "root-105.jsonl",
+      "sha256": "ce70a2ecc272b982cea11a0a5ac503f969712287d0c779ab87b1df14117ab2c8",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 17,
+        "dual": 82,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 106,
+      "file": "root-106.jsonl",
+      "sha256": "1db0bbfd53ba466485034d1e4d58fbac57fa933276302f7731c7a075e57e9b16",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 132,
+        "dual": 188,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 107,
+      "file": "root-107.jsonl",
+      "sha256": "ff5724424080cedfa547b9ac16d6a95c7f6440b5280d2aba1841ab3d12c1c75a",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 117,
+        "dual": 238,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 108,
+      "file": "root-108.jsonl",
+      "sha256": "6e809dc2a321fd11f08877ac4cf66daf6ae38cf480051ec25e840a7337581971",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 78,
+        "dual": 130,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 109,
+      "file": "root-109.jsonl",
+      "sha256": "de3cb28ed584aa66f0dee070365dee3b007a8c5bfe09401a561d2247a2f25e9f",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 77,
+        "dual": 69,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 110,
+      "file": "root-110.jsonl",
+      "sha256": "026adbad426094b2f523cac6edd53b0f92a73d34937081937ce56b9fc2ba162a",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 26,
+        "dual": 70,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 111,
+      "file": "flex-known153-111.jsonl",
+      "sha256": "575a2fbc18def957113fd5bf80ca689cca116d08ac540ace81b690f5e5467313",
+      "replay_log": "replay-known153-pass4.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 3529,
+        "split": 3181,
+        "dual": 4455,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 112,
+      "file": "root-112.jsonl",
+      "sha256": "6651d90907c8e077fa08d363727d5789ad6813eb2aad4141020cc2bc4853ed7f",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 401,
+        "dual": 725,
+        "split": 332,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 113,
+      "file": "root-113.jsonl",
+      "sha256": "9533aaedbc5acb07e4f117ae33245218aafd497cbb06850064c10c3dc7b47999",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "dual": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 114,
+      "file": "flex-114.jsonl",
+      "sha256": "6eccdd514e6dec06d67b9ad79ec08c1556e070f3da728161711cf17cc6f34d5c",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 7461,
+        "dual": 10415,
+        "split": 6439,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 115,
+      "file": "flex-known153-115.jsonl",
+      "sha256": "9c36543a4c816b428215ebd6b3d2830d0e8d74d16816f8699b474fe11e5d4e3c",
+      "replay_log": "replay-known153-pass4.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1955,
+        "dual": 4523,
+        "split": 1509,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 116,
+      "file": "flex-116.jsonl",
+      "sha256": "a6092c92ef7729fc9a9b13857982204765bae7ba221fadd60b5f035ec5c999d8",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 117,
+      "file": "flex-known153-117.jsonl",
+      "sha256": "6583bc00a2bf153a4eb771b1069b2d0ec88353925ac63da0e97c3f055764ab0e",
+      "replay_log": "replay-known153-pass4.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 489,
+        "dual": 1028,
+        "split": 140,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 118,
+      "file": "root-118.jsonl",
+      "sha256": "e5ca61698cc9d6f4c505e153e3a8bcb28adcdded40d591736d2fb09d4028f988",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 666,
+        "dual": 1279,
+        "split": 460,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 119,
+      "file": "root-119.jsonl",
+      "sha256": "d9eca51a5c01be5f16ab71519e9e5142f9fc0bc7e93aba4700932e73dfc92939",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 120,
+      "file": "root-120.jsonl",
+      "sha256": "740c73bfac183a24d2e4ee56233417bcaa9cb100d5d4b456774251493eeaf40b",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 168,
+        "dual": 428,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 121,
+      "file": "root-121.jsonl",
+      "sha256": "bd7b1575513a621b6a46366933445d32e0ef346138b535a3d738c7050375029f",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 24,
+        "dual": 28,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 122,
+      "file": "root-122.jsonl",
+      "sha256": "f56248b1f1ed61535e5f80d73e027aebaace093c64249ee2937588be78ce01b0",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "dual": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 123,
+      "file": "fast-known153-123.jsonl",
+      "sha256": "77eae3d963ad9a6d364251931aee36b11973316f2cc170ab4dd0dc8d1f8566f1",
+      "replay_log": "replay-fast-pass1.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2079,
+        "dual": 3094,
+        "split": 1459,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 124,
+      "file": "flex-124.jsonl",
+      "sha256": "e09ccb200d29198ac854c2a2e36c35328a678ed21c0e81736feb5110279dae2d",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 639,
+        "dual": 1244,
+        "split": 461,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 125,
+      "file": "root-125.jsonl",
+      "sha256": "7e6ff6811878b6ee6f7bb201fbddafd0a50930ad3724c46de174391f6580f276",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 126,
+      "file": "flex-126.jsonl",
+      "sha256": "9b3d95caaa899ca4ca423a3e460ca87e601955a806de6ae2fa1aa705531a0522",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 316,
+        "dual": 520,
+        "split": 40,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 127,
+      "file": "root-127.jsonl",
+      "sha256": "d33952591a6233fcf9ea380ffad50ab6a458c6c898d912173072c1720a77e9d4",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 99,
+        "dual": 282,
+        "split": 44,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 128,
+      "file": "root-128.jsonl",
+      "sha256": "f03c1bc433cfdde0ad7a1611fd0131c643eddaf5410d8cb65eaea4f3008b60d2",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 280,
+        "dual": 750,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 129,
+      "file": "fast-known153-129.jsonl",
+      "sha256": "5db89b2cc62db1fe97c57e82d9c626f75c51b647feeb227877c8ba4556ccf9b4",
+      "replay_log": "replay-fast-pass1.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1262,
+        "dual": 2557,
+        "split": 842,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 130,
+      "file": "root-130.jsonl",
+      "sha256": "109cc27b651bf0ad92a30731886a749733291b19bfcba2f32d2b4b27c51dbc3e",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 92,
+        "dual": 198,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 131,
+      "file": "root-131.jsonl",
+      "sha256": "91e45217ae9ba6d472f561ab060b62a1bb0d378d0e94bfea7f7ae9d3b589936e",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 28,
+        "dual": 44,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 132,
+      "file": "flex-132.jsonl",
+      "sha256": "13a2856830cbea284efa8e39bf1d19f621917f5d546690dc15ce00e9e2823e48",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 23,
+        "dual": 30,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 133,
+      "file": "root-133.jsonl",
+      "sha256": "9fa490664294d384ab34775d812e05e800d20431b7f73402f9f89237364bbbe5",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 225,
+        "dual": 367,
+        "split": 118,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 134,
+      "file": "flex-134.jsonl",
+      "sha256": "1f0019dc49d505fd350a1a3d7787d24189b79e2659e187b6d283ac60d0badc41",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 4306,
+        "dual": 4824,
+        "split": 3878,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 135,
+      "file": "flex-135.jsonl",
+      "sha256": "903a203e317937d15498ad13a44f1a4be8b4a1fb472dd37687e09d17518b7632",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2404,
+        "dual": 2899,
+        "split": 1887,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 136,
+      "file": "fast-known153-136.jsonl",
+      "sha256": "5b851e8eab28cb105ae9d4d25c964a46f09cf2d278234c4ab2959cd578662721",
+      "replay_log": "replay-fast-pass2.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 3526,
+        "dual": 3932,
+        "split": 3132,
+        "early_signed": 12,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 137,
+      "file": "flex-137.jsonl",
+      "sha256": "37cef0821b2d6363e96d085852648a7b2c5786c90f7c14acdb469f93024956cd",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2326,
+        "dual": 2760,
+        "split": 1819,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 138,
+      "file": "fast-known153-138.jsonl",
+      "sha256": "21b7aeb90b66e0824e4c8c763eeb5ec222d63c73ba06f5537d42cd5f5f2895e1",
+      "replay_log": "replay-fast-pass2.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2886,
+        "dual": 6956,
+        "split": 752,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 139,
+      "file": "fast-known153-139.jsonl",
+      "sha256": "888ac3369a8bd8bc4ac316c5818e4ae3346e12a3df67aaf69dea56aa5c1c6716",
+      "replay_log": "replay-fast-pass2.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1012,
+        "dual": 2795,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 140,
+      "file": "flex-140.jsonl",
+      "sha256": "3e8a0d6c1b2fa0671067715e4a2eb01c401f15d8d3b1406dcb859fecf3112195",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1434,
+        "dual": 3127,
+        "split": 510,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 141,
+      "file": "root-141.jsonl",
+      "sha256": "63cebeba4b6bd0fcc6f8eeb7fa8cceefceae9bdf1cf187d54c47f29b1ccaafd8",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 13,
+        "dual": 7,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 142,
+      "file": "flex-142.jsonl",
+      "sha256": "47de0ea273dd4d5aabc411f5c7f1bbfae1abf423a980a29b31d5b3ba73b4f4b2",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 4650,
+        "dual": 7021,
+        "split": 2752,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 143,
+      "file": "flex-143.jsonl",
+      "sha256": "02d3591537e502f782355f4776009669d1be6e6c4c2780cef0ecee7dbd7a6008",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 123,
+        "dual": 364,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 144,
+      "file": "flex-144.jsonl",
+      "sha256": "ff75f94c1d156d5cf9743e2985afaaa60928b0ebb0eaa7f731bdcd327e45188c",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 145,
+      "file": "fast-known153-145.jsonl",
+      "sha256": "5dbcbf86d1365aa138c00650d1714bc9f1a3e922a41463caaf0c13c34983ba19",
+      "replay_log": "replay-fast-pass3.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2790,
+        "dual": 4140,
+        "split": 1606,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 146,
+      "file": "root-146.jsonl",
+      "sha256": "f155d8397da7d6f108825062bf944ff7cf792d5dac1a70f60fd4dc3198ee25dd",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 147,
+      "file": "resume-known153-147.jsonl",
+      "sha256": "afb1e074dd50c1fe20d33e630591d9a2f881484f503ba273b275a794189de415",
+      "replay_log": "verify-resume-known153-147.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 10820,
+        "dual": 22143,
+        "split": 5029,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 148,
+      "file": "flex-148.jsonl",
+      "sha256": "e0245e46b0d1399e1f69d3090827833fb0c51e000cd7c8cc6432f564a0416580",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1417,
+        "dual": 2873,
+        "split": 660,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 149,
+      "file": "fast-known153-149.jsonl",
+      "sha256": "042df05324299a5951fc13f868fcc87c2a762b77ccad982b743bcc8dd0014d86",
+      "replay_log": "replay-fast-pass3.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1180,
+        "dual": 2806,
+        "early_signed": 110,
+        "split": 349,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 150,
+      "file": "flex-150.jsonl",
+      "sha256": "5cec66bd9d0dd78c92bc84e0a9c4d73e51f6911ace630f291466c37d12135c67",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 6,
+        "dual": 3,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 151,
+      "file": "flex-151.jsonl",
+      "sha256": "67ea0283e824b7bdc82f6f2ca07453b62f2d68c5e2e6e70beedb0b64fdcce0cb",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1023,
+        "dual": 1463,
+        "split": 660,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 152,
+      "file": "flex-152.jsonl",
+      "sha256": "e43e70f4b9987f83f10febab0682145d1abd8946e3dfd52cfd5b63a54a09dee6",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1236,
+        "dual": 1523,
+        "split": 960,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 153,
+      "file": "flex-153.jsonl",
+      "sha256": "cc3a6d53fbea64a41d9ad7be5f333aa91d00babd357742fc5bc2b6a669cf3b29",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "dual": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 154,
+      "file": "root-154.jsonl",
+      "sha256": "b3f173dbab2391209c1cd4d4592c76bb0956b6289a8f4b30a745633465f24f10",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 109,
+        "dual": 258,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 155,
+      "file": "flex-155.jsonl",
+      "sha256": "86a347f5ffadd2e0cde13fdaf78e913bf18f47b52d31053638de1f8fac75a9b1",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 156,
+      "file": "flex-156.jsonl",
+      "sha256": "1afc8c2886810ddcaaad86ef9363d0d91535cb60c19cbde84362b60d68ed9034",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 157,
+      "file": "flex-157.jsonl",
+      "sha256": "b9284f6f4000f01917e94d6724e12f78bc127d1e7c8c724ee075c9275cacb5bf",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 49,
+        "dual": 134,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 158,
+      "file": "flex-158.jsonl",
+      "sha256": "a4698fba7b2cc9f70c2ab365aa85629d415328d917abd48bf7e0bde26464c2c0",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 41,
+        "dual": 86,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 159,
+      "file": "flex-159.jsonl",
+      "sha256": "6ee4be7cccf7bb98424e18347af71c1fe4d5eaf02a89a2bdb209eeacddc89afc",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2152,
+        "dual": 3336,
+        "split": 1501,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 160,
+      "file": "flex-known153-160.jsonl",
+      "sha256": "a5499560a65c4e9e6fb9255720f212d0ee456bbf9a191082e243e29384808d1e",
+      "replay_log": "replay-known153-pass1.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 16040,
+        "dual": 19266,
+        "split": 13658,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 161,
+      "file": "flex-161.jsonl",
+      "sha256": "5fc7b9eeef4c710aa6eb275f38a1ae9b38f9f5606bfc78dda45a0d50cd8af3de",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 5342,
+        "split": 4414,
+        "dual": 6973,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 162,
+      "file": "root-162.jsonl",
+      "sha256": "f5a2a729edac2e722f32ffdea88b722d14f6304b761c582f6be2f79c6dbccf8d",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 16,
+        "dual": 17,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 163,
+      "file": "flex-163.jsonl",
+      "sha256": "d57bff15959e104ac335db868bff553bfce00152554a191f9d6f720b48aa0fdc",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 6018,
+        "dual": 10785,
+        "split": 3976,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 164,
+      "file": "flex-known153-164.jsonl",
+      "sha256": "5aabb0971acc01977cb3916ffe34b3859e079c01307f5a1dd026124959707f5f",
+      "replay_log": "replay-known153-pass1.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 19339,
+        "dual": 22708,
+        "split": 16450,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 165,
+      "file": "flex-known153-165.jsonl",
+      "sha256": "e5375c3c373dbd8ac0b129a44a022273c7ae73e3f0f7ea462b77b9c468b8339b",
+      "replay_log": "replay-known153-pass2.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 17376,
+        "dual": 21593,
+        "split": 13714,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 166,
+      "file": "flex-166.jsonl",
+      "sha256": "3c120de8a99f732a86acb03ee3b4a3d899dfcb487bca4fcfd87651d218d65dac",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 32,
+        "dual": 25,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 167,
+      "file": "flex-167.jsonl",
+      "sha256": "115fe5e9e93e44a7a7b9cc60525aee03ebdbb65dd33da42b16371e09c99f3376",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 4609,
+        "dual": 9813,
+        "split": 2276,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 168,
+      "file": "flex-168.jsonl",
+      "sha256": "b996980c8b51d2b8290f77ae86cf3e5109c4c74f383abb1eedd26b72f28d7431",
+      "replay_log": "replay-flex-pass3.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 6361,
+        "dual": 9115,
+        "split": 4116,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 169,
+      "file": "resume-known153-169.jsonl",
+      "sha256": "ac7de1bbfdf7fe73f40d816af87ad77594466f4759e4df73f867492b92b2bf52",
+      "replay_log": "verify-fastrank-resume-known153-169.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 49200,
+        "dual": 61513,
+        "split": 38310,
+        "early_signed": 36,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 170,
+      "file": "root-170.jsonl",
+      "sha256": "cb0abac054b729e701c5f03b631154a8f8582130dcde6be2bb32f21be94ddc93",
+      "replay_log": "replay-completed-0.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 43,
+        "dual": 52,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 171,
+      "file": "flex-171.jsonl",
+      "sha256": "eb223a12559a9eefd9f7ee7e5844d052ba64702e919a059ff76be08bbe75294d",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 249,
+        "dual": 510,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 172,
+      "file": "flex-172.jsonl",
+      "sha256": "e1c654963da4ed3d4ebfc871d6f953a41c86ff6ba12e19a7516f3896e8bd8b8d",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 25,
+        "dual": 37,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 173,
+      "file": "flex-173.jsonl",
+      "sha256": "a8029a5712728782e94595ebc471e19a7a379a8cbfd365e457b14158a0e50047",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1,
+        "dual": 2,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 174,
+      "file": "fastresume-known153-174.jsonl",
+      "sha256": "11f90798bd5136abcc9a1145bc2a0ef8fb14bde7076948d56802d17e03f60256",
+      "replay_log": "verify-fastrank-fastresume-known153-174.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 16859,
+        "dual": 31772,
+        "split": 9278,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 175,
+      "file": "flex-known153-175.jsonl",
+      "sha256": "ef6e2fb2bbf1dda8a2e6e16683c462d5082b5f2f698ce4b348cc13dbc99a0d24",
+      "replay_log": "replay-known153-pass1.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1761,
+        "dual": 2982,
+        "split": 758,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 176,
+      "file": "fastresume-known153-176.jsonl",
+      "sha256": "0ec11a7ff4cd815b1563c7f8027eb48174047d6032b283b71aa2bf28fc4ed246",
+      "replay_log": "verify-fastrank-fastresume-known153-176.log",
+      "verifier": "verify154_early_tree_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 40622,
+        "dual": 49251,
+        "split": 32205,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 177,
+      "file": "flex-177.jsonl",
+      "sha256": "2c386465534a95172437ecc27ae34d67075b39369e1693150cc09d6dc08c97f4",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 40,
+        "dual": 25,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 178,
+      "file": "root-178.jsonl",
+      "sha256": "c1cba9b0295ed4581f61b4e61d568cd1b601d514625a980c83e82843c6a3669d",
+      "replay_log": "replay-completed-1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 167,
+        "dual": 346,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 179,
+      "file": "flex-179.jsonl",
+      "sha256": "fdb5a5d2e6fb8f0efc1116bafc6a4be3748f79c0fc4815e6296d671c07e04178",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 58,
+        "dual": 117,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 180,
+      "file": "flex-180.jsonl",
+      "sha256": "a3b2c41a6e69a61db17c0bf85e2445c878aa1a3bb19178814868bcf746a71046",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 18,
+        "dual": 32,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 181,
+      "file": "flex-known153-181.jsonl",
+      "sha256": "901042322ae49c8c7036c75c39203472725ab16107fffabe3639e9298f0257a4",
+      "replay_log": "replay-known153-pass1.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 10,
+        "dual": 20,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 182,
+      "file": "flex-known153-182.jsonl",
+      "sha256": "77ff4c767b9e980256ba3bd1148f48210e421d559548cafbb11026eeb1fb6741",
+      "replay_log": "replay-known153-pass2.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 183,
+      "file": "flex-known153-183.jsonl",
+      "sha256": "cd2fc4d59b6031dbbc8151df0de1a528c163043236e725ba6ab6094cbc98a453",
+      "replay_log": "replay-known153-pass2.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 184,
+      "file": "flex-184.jsonl",
+      "sha256": "d574c388fcf2ad84d7cf5eedde49823a0c1860d5f0296628d7c0e930b3e263e9",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 601,
+        "dual": 1004,
+        "split": 354,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 185,
+      "file": "flex-185.jsonl",
+      "sha256": "6e029b33d8c02374e703bbb397307c5d7acf987024d7ec99891a0d4cbbb3a57a",
+      "replay_log": "replay-flex-pass3.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 11025,
+        "dual": 12765,
+        "split": 10152,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 186,
+      "file": "flex-186.jsonl",
+      "sha256": "9d233c05f287f5e3835b341b239ca021645591760f622363c96f56fd46742fe6",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2176,
+        "dual": 2900,
+        "split": 1590,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 187,
+      "file": "flex-known153-187.jsonl",
+      "sha256": "715b574041abdde8e60f8d878053329f634f5944a5e48d093080d9748f2b3091",
+      "replay_log": "replay-known153-pass2.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 307,
+        "dual": 944,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 188,
+      "file": "flex-known153-188.jsonl",
+      "sha256": "de365414d6b8939472f77f8bf42101dc0c0a0c31934508f41db315c57151521b",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 345,
+        "dual": 892,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 189,
+      "file": "flex-known153-189.jsonl",
+      "sha256": "e4075469f780dc1a33cf4aefd7ddebe839c48853ebc812c1122346a21fa5e410",
+      "replay_log": "replay-known153-pass2.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2129,
+        "dual": 3236,
+        "split": 1270,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 190,
+      "file": "flex-190.jsonl",
+      "sha256": "45014bdaedb2a5720609d2629929b1c9770590fc8604835f990901441cadd516",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 4,
+        "dual": 38,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 191,
+      "file": "flex-known153-191.jsonl",
+      "sha256": "17947ad5ade88446dbe7174bb423cc69ec2147adf90a997a6856f8e5f5bc443b",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 445,
+        "dual": 1046,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 192,
+      "file": "flex-192.jsonl",
+      "sha256": "2baa94c210e0b096ff0fb2d2a4d0b1dc5588e354bdc63054cd3c58dc610f804d",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 1306,
+        "dual": 3244,
+        "split": 284,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 193,
+      "file": "flex-known153-193.jsonl",
+      "sha256": "1c0138b0cd54a13f01323025e8fae49a8bf168e3164bac054e5f56049514118d",
+      "replay_log": "replay-known153-pass2.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 3,
+        "dual": 6,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 194,
+      "file": "flex-known153-194.jsonl",
+      "sha256": "0c5572f1dd359dd03e94863a047c6c2db2bd33274991e8dd43fee6b67d0f3f05",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 3,
+        "dual": 6,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 195,
+      "file": "flex-known153-195.jsonl",
+      "sha256": "9d20c615616eeed86d7f73f839fce2657bcd4f46651c83f53ab5b997bd8ee808",
+      "replay_log": "replay-known153-pass2.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "dual": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 196,
+      "file": "flex-196.jsonl",
+      "sha256": "7dbbe94f69ab83c2a2d2a36529914663d781f7750e5f7c4e9ffe8a69ef708e4a",
+      "replay_log": "replay-flex-pass2.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 2,
+        "dual": 1,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 197,
+      "file": "flex-known153-197.jsonl",
+      "sha256": "08d601bc93ff208ed6fc5808290b56b8eb4f19cadde580af1c05eed11e04ca7f",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 163,
+        "dual": 604,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 198,
+      "file": "flex-198.jsonl",
+      "sha256": "264a17f019127f0e4907d6ad48208add754544fa5dafa7424c8adb4bb4507e04",
+      "replay_log": "replay-flex-pass1.log",
+      "verifier": "verify154_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 144,
+        "dual": 265,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 199,
+      "file": "flex-known153-199.jsonl",
+      "sha256": "dcf4a68a9b66b4f7157dcdbf89b7e595117791625fef8265e3e33f0d93652cdf",
+      "replay_log": "replay-known153-pass2.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 99,
+        "dual": 218,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 200,
+      "file": "flex-known153-200.jsonl",
+      "sha256": "f3a8114118f85975ce115572214ee0e4b049d58c2348adb832a9e97aa7bad403",
+      "replay_log": "replay-known153-pass3.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 276,
+        "dual": 870,
+        "root_end": 1,
+        "complete": 1
+      }
+    },
+    {
+      "position": 201,
+      "file": "flex-known153-201.jsonl",
+      "sha256": "8e40bbc96fd12ffc1ed3e61a23b6a1c796f1bbc3a6bb816ae92a4dc5dc304bc1",
+      "replay_log": "replay-known153-pass2.log",
+      "verifier": "verify154_known153_batch.py",
+      "events": {
+        "shard": 1,
+        "root_begin": 1,
+        "keep": 151,
+        "dual": 387,
+        "root_end": 1,
+        "complete": 1
+      }
+    }
+  ],
+  "missing": [],
+  "event_totals": {
+    "shard": 202,
+    "root_begin": 202,
+    "keep": 338417,
+    "root_end": 202,
+    "complete": 202,
+    "dual": 502280,
+    "split": 236653,
+    "early_signed": 166
+  },
+  "structural_snapshot_sha256": "3055712f54971caf5f92e5950ab251221d2866654b197df795af9b39d938c827"
+}
